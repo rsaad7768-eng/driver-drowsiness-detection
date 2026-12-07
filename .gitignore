@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.keras
+*.h5
+*.onnx
+kaggle.json
+.kaggle/
+drowsiness-dataset.zip
+/content/
